@@ -8,20 +8,21 @@ body {
   font-weight: 800;
 }
 
+.para {
+  font-size: 22px;
+}
+
 .small-para {
   font-size: 14px;
   font-weight: 800;
 }
 
-.para {
-  font-size: 22px;
-}
-
-.confirm {
+/* Change the selector from class to an ID, which is a higher prioritization in specificity */
+#confirm-button {
   background: green;
   color: white;
   font-weight: bold;
-} 
+}
 
 .button {
   background-color: rgb(255, 255, 255);
@@ -29,7 +30,8 @@ body {
   font-size: 20px;
 }
 
-.child {
+/* Added another class selector 'text', to increase the class number for a higher prioritization in the cascade */
+.text.child {
   color: rgb(0, 0, 0);
   font-weight: 800;
   font-size: 14px;
